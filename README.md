@@ -8,6 +8,7 @@ its script, scenes and a README; the tooling they share lives in `kit/`.
 |-------|-------|
 | [`thinking-video`][thinking] | How "thinking" (reasoning) mode works in modern LLMs |
 | [`inference-video`][inference] | Running models locally, in two parts: memory bandwidth and mixture of experts; quantization, attention and the KV cache |
+| [`ai-series-video`][aiseries] | Making an AI-generated cinematic series on a Mac Studio: what runs locally, what to rent, and why |
 
 The rendered videos aren't committed (H.264 doesn't delta-compress, so every
 re-render would add a full copy to git history). They're published as GitHub
@@ -93,3 +94,4 @@ Needs `uv` and `ffmpeg`.
 [kokoro]: https://huggingface.co/hexgrad/Kokoro-82M
 [thinking]: thinking-video/README.md
 [inference]: inference-video/README.md
+[aiseries]: ai-series-video/README.md

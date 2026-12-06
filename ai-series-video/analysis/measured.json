@@ -1,0 +1,15 @@
+{
+ "_note": "Measured on this Mac Studio (M5 Ultra, 30-core CPU, 64-core GPU, 256 GB) on 2026-12-05 with analysis/llm_bench.py against LM Studio. Model: unsloth/qwen3.8-flash-next (159.19 GB on disk). Output: analysis/shot-list-qwen3.8.txt.",
+ "machine": "Mac Studio · M5 Ultra · 64-core GPU · 256 GB",
+ "llm_model": "Qwen3.8 Flash-Next",
+ "llm_size_gb": 159,
+ "llm_decode_tps": 57.4,
+ "llm_ttft_s": 0.09,
+ "llm_total_s": 99.3,
+ "llm_reasoning_tokens": 4966,
+ "llm_answer_tokens": 728,
+ "llm_shots": 14,
+ "kokoro_audio_s": 528,
+ "kokoro_wall_s": 24.4,
+ "_kokoro_note": "uv run kit/tts_kokoro.py ai-series-video heart, cold cache, model already downloaded; wall time includes model load"
+}
